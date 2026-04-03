@@ -1,0 +1,12 @@
+{
+  "name": "shiro-assistant",
+  "version": "1.0.0",
+  "description": "AI chat widget for The Shiro Club — powered by Claude",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
